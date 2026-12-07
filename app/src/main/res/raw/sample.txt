@@ -1,0 +1,3 @@
+Line 1: Welcome to Android Storage Lab
+Line 2: This file is stored in res/raw
+Line 3: Resources are read-only at runtime
